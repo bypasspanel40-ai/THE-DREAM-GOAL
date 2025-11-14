@@ -1,0 +1,144 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+  background: #f5f5f5;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6200ea;
+  color: white;
+  padding: 1em 2em;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+header .center {
+  flex: 1;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+header .subtitle {
+  margin: 0;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+#themeToggle {
+  border: none;
+  background: #fff;
+  color: #000;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2em auto;
+  text-align: center;
+}
+
+.grade-buttons button {
+  margin: 0.5em;
+  padding: 0.8em 1.5em;
+  background: #6200ea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Subject cards with colors */
+.subject-card {
+  padding: 1em;
+  border-radius: 8px;
+  margin: 1em 0;
+  text-align: left;
+  color: white;
+}
+.subject-Tamil { background: #e53935; }          /* Red */
+.subject-English { background: #4caf50; }        /* Green */
+.subject-Maths { background: #2196f3; }          /* Blue */
+.subject-HealthScience { background: #ff9800; }  /* Orange */
+.subject-Sinhala { background: #9c27b0; }        /* Purple */
+.subject-Islam { background: #009688; }          /* Teal */
+
+.subject-card h4 {
+  margin: 0 0 0.5em 0;
+}
+.subject-card textarea {
+  width: 100%;
+  height: 50px;
+  margin: 0.5em 0;
+  border-radius: 5px;
+  border: none;
+  resize: none;
+  padding: 5px;
+}
+.subject-card button {
+  margin-right: 5px;
+  border: none;
+  padding: 0.4em 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  background: white;
+  color: black;
+}
+.file-item {
+  margin-top: 10px;
+  background: rgba(255,255,255,0.2);
+  padding: 0.5em;
+  border-radius: 5px;
+  color: white;
+}
+
+/* Notification */
+.notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: white;
+  padding: 1em 1.5em;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+}
+.notification.show {
+  opacity: 1;
+  transform: translateY(-10px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 2em;
+  padding: 1em;
+  background: #f0f0f0;
+  font-size: 0.9em;
+  color: #333;
+}
+
+/* Dark Theme */
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+body.dark header {
+  background: #333;
+}
+body.dark footer {
+  background: #222;
+  color: #ccc;
+}
+body.dark .grade-buttons button {
+  background: #333;
+}

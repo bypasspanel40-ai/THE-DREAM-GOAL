@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE DREAM GOAL | Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="left">
+      <button id="themeToggle">🌞 Light</button>
+    </div>
+    <div class="center">
+      <h1>THE DREAM GOAL</h1>
+      <p class="subtitle">Admin Panel</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <h2>Select Grade</h2>
+    <div class="grade-buttons">
+      <button onclick="selectGrade(1)">Grade 1</button>
+      <button onclick="selectGrade(2)">Grade 2</button>
+      <button onclick="selectGrade(3)">Grade 3</button>
+      <button onclick="selectGrade(4)">Grade 4</button>
+      <button onclick="selectGrade(5)">Grade 5</button>
+    </div>
+
+    <div id="subject-section" class="hidden">
+      <h3 id="selected-grade-title"></h3>
+      <div id="subjects"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Created by <strong>Mhd. Rinas</strong></p>
+  </footer>
+
+  <div id="notification" class="notification hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
